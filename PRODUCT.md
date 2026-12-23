@@ -44,7 +44,7 @@ Fixed for this round (confirmed, not open for revision without the user changing
 - Service area: Charlotte, Matthews, Huntersville, NC (Charlotte metro).
 - Founded 2009; tagline "Comfort you can count on, every season."
 
-Visual identity (palette, logo mark, type) is not product truth and lives in DESIGN.md instead, which is the source of truth for the current look — it has changed at least once already (most recently to "The Gauge Bridge" instrument-panel world) without any of the facts above changing.
+Visual identity (palette, logo mark, type) is not product truth and lives in DESIGN.md instead, which is the source of truth for the current look — the look can change without any of the facts above changing.
 
 ## Evidence on Hand
 
